@@ -1,0 +1,16 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+.pytest_cache/
+
+# Databases & temp files
+*.db
+*.sqlite
+*.sqlite3
+.env
+.DS_Store
+Thumbs.db

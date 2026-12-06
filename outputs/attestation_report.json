@@ -1,0 +1,85 @@
+{
+  "as_of": "2026-12-05 17:59:00",
+  "reporting_gate_status": "RED - REPORTING BLOCKED",
+  "p1_critical_breaks": 423,
+  "p2_high_breaks": 3168,
+  "p3_medium_breaks": 3015,
+  "dq_pass_rate_pct": 94.71,
+  "full_control_pass_rate_pct": 45.35,
+  "total_reported_rwa_usd": 2840029089.03,
+  "total_cet1_capital_8pct_usd": 227202327.11,
+  "rating_surcharge_rwa_usd": 48745070.13,
+  "rating_surcharge_cet1_usd": 3899605.61,
+  "owner_escalation_queue": [
+    {
+      "root_cause_owner": "Credit Risk Rating Team",
+      "severity": "P1 - CRITICAL",
+      "breaks": 159,
+      "sla_hours": 4,
+      "rwa_impact_usd": 48745070.11
+    },
+    {
+      "root_cause_owner": "Collateral Operations",
+      "severity": "P1 - CRITICAL",
+      "breaks": 105,
+      "sla_hours": 4,
+      "rwa_impact_usd": 219926497.43
+    },
+    {
+      "root_cause_owner": "Sub-Ledger Interface / Ops",
+      "severity": "P1 - CRITICAL",
+      "breaks": 82,
+      "sla_hours": 4,
+      "rwa_impact_usd": 5655357.85
+    },
+    {
+      "root_cause_owner": "Trade Capture / Front Office",
+      "severity": "P1 - CRITICAL",
+      "breaks": 50,
+      "sla_hours": 2,
+      "rwa_impact_usd": 89570777.96
+    },
+    {
+      "root_cause_owner": "Reconciliation / Reference Data",
+      "severity": "P1 - CRITICAL",
+      "breaks": 27,
+      "sla_hours": 4,
+      "rwa_impact_usd": 41614179.82
+    },
+    {
+      "root_cause_owner": "Credit Risk / Margin Desk",
+      "severity": "P2 - HIGH",
+      "breaks": 3031,
+      "sla_hours": 24,
+      "rwa_impact_usd": 1371607696.13
+    },
+    {
+      "root_cause_owner": "Sub-Ledger Interface / Ops",
+      "severity": "P2 - HIGH",
+      "breaks": 47,
+      "sla_hours": 24,
+      "rwa_impact_usd": 1231879.67
+    },
+    {
+      "root_cause_owner": "Collateral Operations",
+      "severity": "P2 - HIGH",
+      "breaks": 45,
+      "sla_hours": 24,
+      "rwa_impact_usd": 7131578.8100000005
+    },
+    {
+      "root_cause_owner": "Legal / Collateral Ops",
+      "severity": "P2 - HIGH",
+      "breaks": 45,
+      "sla_hours": 24,
+      "rwa_impact_usd": 65779812.17
+    },
+    {
+      "root_cause_owner": "Market Data Vendor / Feed Ops",
+      "severity": "P3 - MEDIUM",
+      "breaks": 3015,
+      "sla_hours": 1,
+      "rwa_impact_usd": 174411796.79
+    }
+  ]
+}
